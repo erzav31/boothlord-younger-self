@@ -1,0 +1,1 @@
+{"description":"One Line to Your Younger Self — a single original line sent back to a younger self, written to /output/entry.txt","license":"MIT","main":"main.ts","name":"boothlord-younger-self","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
